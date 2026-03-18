@@ -1,0 +1,16 @@
+/* changing th font family, and background color of the webpage */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: beige;
+}
+
+/* Changing the color of the h1 element to green */
+h1 {
+  color: green;
+  text-align: center;
+}
+
+/* centering the paragraph element to the webpage */
+p {
+  text-align: center;
+}
